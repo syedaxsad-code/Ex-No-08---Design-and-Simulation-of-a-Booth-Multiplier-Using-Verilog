@@ -174,6 +174,7 @@ endmodule
 
 ## Simulation Results
 
+<img width="1920" height="1200" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/8ca52608-12eb-4188-a934-22a43c56ccbe" />
 
 
 
@@ -181,4 +182,3 @@ endmodule
 ## Results
 Successfully designed and simulated a Booth Multiplier in Verilog.
 Performed signed multiplication efficiently.
-
